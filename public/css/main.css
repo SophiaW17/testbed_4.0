@@ -1,25 +1,18 @@
 :root {
-  --background: #a3d6ff;
+  --background: #036679;
   --surface: #feca7a;
-  --text: #1c1c1a;
-  --muted-text: #686762;
-  --primary: #614d48;
-  --border:  #feca7a;
-
-    /* Bootstrap-Farben an dein Branding anpassen */
-  --bs-primary: #b45f3c;
-  --bs-primary-rgb: 180, 95, 60;
-  --bs-body-bg: #fdfcf9;
-  --bs-body-color: #1c1c1a;
-  --bs-border-color: #dedbd3;
-  --bs-link-color: #b45f3c;
-  --bs-link-hover-color: #8f4528;
-} 
-
+  --text: #ffff;
+  --muted-text: #ffffffe0;
+  --primary: #FFFE5E;
+  --border:  #FAF800;
+  --box: #45A3B5;
+  --highlight: #AA49BE;
+  --headnavigationtext: #1b1a1a;
+  --card: #45A3B5;
 * {
   box-sizing: border-box;
 }
-
+/*
 html {
   font-family:
     system-ui,
@@ -78,7 +71,7 @@ body {
 .site-navigation a {
   position: relative;
   display: inline-block;
-  color: var(--text);
+  color: var(--headnavigationtext);
   font-size: 0.95rem;
   font-weight: 600;
   letter-spacing: 0.01em;
@@ -91,7 +84,7 @@ body {
   bottom: -0.5rem;
   left: 0;
   height: 2px;
-  background: var(--primary);
+  background: var(--headnavigationtext);
   content: "";
   transform: scaleX(0);
   transform-origin: right;
@@ -126,7 +119,7 @@ body {
 
 .site-navigation a:hover,
 .site-navigation a[aria-current="page"] {
-  color: var(--primary);
+  color: var(--headnavigationtexty);
 }
 
 .page-content {
@@ -211,7 +204,7 @@ body {
   border: 1px solid var(--border);
   border-radius: 999px;
   background: var(--surface);
-}
+} */
 
 body {
   background-color: var(--background);
@@ -237,11 +230,7 @@ body {
   padding: clamp(2rem, 5vw, 4rem);
   border: 1px solid var(--border);
   border-radius: 1.5rem;
-  background: var(--surface);
-}
-
-.hero-card p {
-  color: var(--muted-text);
+  background: var(--card);
 }
 
 .feature-card {
@@ -254,6 +243,44 @@ body {
     box-shadow 180ms ease;
 }
 
+/* ==========================================
+   HERO-BUTTONS
+   Eigene Highlight-Farbe: #AA49BE
+========================================== */
+
+/* Button „Mehr erfahren“ */
+.hero-button-primary {
+  border: 2px solid var(--highlight);
+  background-color: var(--highlight);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* Mouse Hover und Tastatur-Fokus */
+.hero-button-primary:hover,
+.hero-button-primary:focus {
+  border-color: var(--highlight-dark);
+  background-color: var(--highlight-dark);
+  color: #ffffff;
+}
+
+/* Button „Entdecken“ */
+.hero-button-secondary {
+  border: 2px solid var(--highlight);
+  background-color: transparent;
+  color: var(--highlight);
+  font-weight: 700;
+}
+
+/* Der zweite Button wird beim Hover gefüllt */
+.hero-button-secondary:hover,
+.hero-button-secondary:focus {
+  border-color: var(--highlight);
+  background-color: var(--highlight);
+  color: #ffffff;
+}
+
+/*
 .feature-card:hover {
   box-shadow: 0 1rem 2.5rem rgb(28 28 26 / 10%);
   transform: translateY(-0.3rem);
@@ -261,7 +288,7 @@ body {
 
 .feature-card p {
   color: var(--muted-text);
-}
+} */
 
 .feature-number {
   display: inline-flex;
@@ -280,7 +307,7 @@ body {
   .hero {
     padding-block: 3.5rem;
   }
-}
+} 
 
 /* ----------------------------------
    HEADER / NAVIGATION
@@ -292,40 +319,40 @@ body {
   top: 0;
 
   /* Weniger Leerraum über und unter dem Header-Inhalt */
-  padding-block: 0.005rem;
+  padding-block: 0.002rem;
 
-  border-bottom: 1px solid rgb(28 28 26 / 7%);
-  background: rgb(253 252 249 / 82%);
+  /*border-bottom: var(--border);*/
+  background: var(--box);
 
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  /*backdrop-filter: var(--box);
+  -webkit-backdrop-filter: var(--box);
 }
 
 .site-header-inner {
   display: flex;
-  align-items: center;
+  align-items: center; 
 
   /*
     Die Höhe wird jetzt durch den tatsächlichen Inhalt bestimmt:
     Logo, Navigation und Suche.
   */
-  min-height: 0;
+  min-height: 0; 
 }
 
 /* Logo */
 
-.site-brand {
+/*.site-brand {
   display: inline-flex;
   align-items: center;
   margin: 0;
   padding: 0;
-}
+}*/
 
 .site-logo {
   display: block;
   width: auto;
   height: 8.25rem;
-  max-width: min(15rem, 30vw);
+  max-width: min(30rem, 40vw);
   object-fit: contain;
   object-position: left center;
 }
@@ -369,7 +396,7 @@ body {
   box-shadow: 0 0.3rem 0.8rem rgb(180 95 60 / 22%);
 }
 
-/* Hamburger-Menü */
+/* Hamburger-Menü 
 
 .site-menu-button {
   display: inline-flex;
@@ -385,7 +412,7 @@ body {
 
 .site-menu-button:hover {
   border-color: var(--primary);
-  background: var(--surface);
+  background: var(--textfarbe);
 }
 
 .site-menu-button:focus {
@@ -491,7 +518,7 @@ body {
     min-height: 3rem;
     padding-inline: 1rem;
   }
-}
+} 
 
 /* FINAL: Navigation und Suche exakt ausrichten */
 
@@ -553,3 +580,5 @@ body {
     padding: 0 1.15rem;
     line-height: 1;
   }
+
+  
