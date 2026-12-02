@@ -248,36 +248,36 @@ body {
    Eigene Highlight-Farbe: #AA49BE
 ========================================== */
 
-/* Button „Mehr erfahren“ */
+/* Button „Mehr erfahren“ 
 .hero-button-primary {
   border: 2px solid var(--highlight);
-  background-color: var(--highlight);
-  color: #ffffff;
+  background-color: var(--primary);
+  color: var(--primary);
   font-weight: 700;
-}
+} */
 
-/* Mouse Hover und Tastatur-Fokus */
+/* Mouse Hover und Tastatur-Fokus 
 .hero-button-primary:hover,
 .hero-button-primary:focus {
   border-color: var(--highlight-dark);
   background-color: var(--highlight-dark);
-  color: #ffffff;
-}
-
-/* Button „Entdecken“ */
-.hero-button-secondary {
-  border: 2px solid var(--highlight);
-  background-color: transparent;
   color: var(--highlight);
+}*/
+
+/* Button „Entdecken“ 
+.hero-button-secondary {
+  border: 2px solid var(--border);
+  background-color: transparent;
+  color: var(--);
   font-weight: 700;
 }
 
-/* Der zweite Button wird beim Hover gefüllt */
+/* Der zweite Button wird beim Hover gefüllt 
 .hero-button-secondary:hover,
 .hero-button-secondary:focus {
   border-color: var(--highlight);
   background-color: var(--highlight);
-  color: #ffffff;
+  color: #ffffff; */
 }
 
 /*
