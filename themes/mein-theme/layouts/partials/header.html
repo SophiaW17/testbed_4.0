@@ -1,0 +1,68 @@
+<header class="site-header">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container site-header-inner">
+      <a
+        class="navbar-brand site-brand"
+        href="{{ site.Home.RelPermalink }}"
+        aria-label="{{ site.Title }} – Zur Startseite"
+      >
+        <img
+          class="site-logo"
+          src="{{ "images/logo.png" | relURL }}"
+          alt="{{ site.Title }}"
+        />
+      </a>
+
+      <button
+        class="navbar-toggler site-menu-button"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNavigation"
+        aria-controls="mainNavigation"
+        aria-expanded="false"
+        aria-label="Navigation öffnen"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavigation">
+  <ul class="navbar-nav site-navigation ms-lg-auto">
+    {{ range site.Menus.main }}
+      <li class="nav-item">
+        <a
+          class="nav-link {{ if $.IsMenuCurrent "main" . }}active{{ end }}"
+          href="{{ .URL }}"
+          {{ if $.IsMenuCurrent "main" . }}aria-current="page"{{ end }}
+        >
+          {{ .Name }}
+        </a>
+      </li>
+    {{ end }}
+  </ul>
+
+  <form
+    class="site-search d-flex"
+    role="search"
+    action="{{ "suche/" | relURL }}"
+    method="get"
+  >
+    <label class="visually-hidden" for="site-search-input">
+      Website durchsuchen
+    </label>
+
+    <input
+      id="site-search-input"
+      class="form-control"
+      type="search"
+      name="q"
+      placeholder="Suche"
+      aria-label="Website durchsuchen"
+    />
+
+    <button class="btn site-search-button" type="submit">
+      Suchen
+    </button>
+  </form>
+</div>
+  </nav>
+</header>

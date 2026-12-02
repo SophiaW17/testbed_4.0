@@ -1,0 +1,27 @@
+baseURL = 'http://localhost:1313/'
+languageCode = 'en-us'
+title = 'Testbed'
+theme = 'mein-theme'
+
+[params]
+  description = 'Official Testbed website.'
+
+[[menu.main]]
+  name   = "About"
+  url    = "/about"
+  weight = 10
+
+[[menu.main]]
+  name   = "Test"
+  url    = "/test"
+  weight = 10
+
+[[menu.main]]
+  name   = "Testbed"
+  url    = "/testbed"
+  weight = 10
+
+[[menu.main]]
+  name   = "Contact"
+  url    = "/contact"
+  weight = 30

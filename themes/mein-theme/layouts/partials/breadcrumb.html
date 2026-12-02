@@ -1,0 +1,15 @@
+{{ if not .IsHome }}
+  <nav class="container breadcrumb-wrapper" aria-label="breadcrumb">
+    <ol class="breadcrumb">
+      {{ range .Ancestors.Reverse }}
+        <li class="breadcrumb-item">
+          <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+        </li>
+      {{ end }}
+
+      <li class="breadcrumb-item active" aria-current="page">
+        {{ .Title }}
+      </li>
+    </ol>
+  </nav>
+{{ end }}
