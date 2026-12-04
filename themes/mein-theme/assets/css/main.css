@@ -9,6 +9,8 @@
   --highlight: #AA49BE;
   --headnavigationtext: #1b1a1a;
   --card: #45A3B5;
+ }
+
 * {
   box-sizing: border-box;
 }
@@ -248,47 +250,47 @@ body {
    Eigene Highlight-Farbe: #AA49BE
 ========================================== */
 
-/* Button „Mehr erfahren“ 
+Button „Mehr erfahren“ 
 .hero-button-primary {
   border: 2px solid var(--highlight);
   background-color: var(--primary);
   color: var(--primary);
   font-weight: 700;
-} */
+} 
 
-/* Mouse Hover und Tastatur-Fokus 
+ Mouse Hover und Tastatur-Fokus 
 .hero-button-primary:hover,
 .hero-button-primary:focus {
   border-color: var(--highlight-dark);
   background-color: var(--highlight-dark);
   color: var(--highlight);
-}*/
+}
 
-/* Button „Entdecken“ 
+Button „Entdecken“ 
 .hero-button-secondary {
   border: 2px solid var(--border);
   background-color: transparent;
-  color: var(--);
+  color: var(--primary);
   font-weight: 700;
-}
+} 
 
-/* Der zweite Button wird beim Hover gefüllt 
+Der zweite Button wird beim Hover gefüllt 
 .hero-button-secondary:hover,
 .hero-button-secondary:focus {
   border-color: var(--highlight);
   background-color: var(--highlight);
-  color: #ffffff; */
+  color: #ffffff; 
 }
 
-/*
+
 .feature-card:hover {
   box-shadow: 0 1rem 2.5rem rgb(28 28 26 / 10%);
   transform: translateY(-0.3rem);
-}
+} 
 
 .feature-card p {
   color: var(--muted-text);
-} */
+} 
 
 .feature-number {
   display: inline-flex;
@@ -580,5 +582,4 @@ body {
     padding: 0 1.15rem;
     line-height: 1;
   }
-
-  
+ }
