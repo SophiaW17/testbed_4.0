@@ -96,13 +96,11 @@ body {
 {
   color: var(--headnavigationtext);
 }
-
 .site-navigation a:hover::after,
 .site-navigation a[aria-current="page"]::after {
   transform: scaleX(1);
   transform-origin: left;
-}
-
+} 
 @media (max-width: 40rem) {
   .header-inner {
     align-items: flex-start;
@@ -274,10 +272,10 @@ body {
 .hero-button-primary {
   display: inline-block;
   padding: 0.8rem 1.2rem;
-  border: 2px solid var(--highlight);
+  border: 2px solid var(--text);
   border-radius: 999px;
   background-color: var(--box);
-  box-shadow:  0 6px 18px rgba(170, 73, 190, 1);
+  box-shadow:  0 6px 18px rgba(255, 255, 255, 1);
   color: #fff;
   font-weight: 700;
   text-decoration: none;
@@ -353,20 +351,18 @@ body {
   background: var(--box);
 
   /*backdrop-filter: var(--box);
-  -webkit-backdrop-filter: var(--box);
+  -webkit-backdrop-filter: var(--box);*/
 }
 
-.site-header-inner {
+/*.site-header-inner {
   display: flex;
-  align-items: center; 
+  align-items: center; */
 
   /*
     Die Höhe wird jetzt durch den tatsächlichen Inhalt bestimmt:
     Logo, Navigation und Suche.
   */
-  min-height: 0; 
-}
-
+  /*min-height: 0;}*/
 /* Logo */
 
 .site-brand {
