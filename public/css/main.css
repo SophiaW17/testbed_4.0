@@ -14,7 +14,7 @@
 * {
   box-sizing: border-box;
 }
-/*
+
 html {
   font-family:
     system-ui,
@@ -40,9 +40,6 @@ body {
 .content {
   min-height: calc(100vh - 10rem);
   padding-block: 3rem;
-}
-
-
 }
 
 .site-brand {
@@ -94,8 +91,9 @@ body {
 }
 
 .site-navigation a:hover,
-.site-navigation a[aria-current="page"] {
-  color: var(--primary);
+.site-navigation a[aria-current="page"] 
+{
+  color: var(--headnavigationtext);
 }
 
 .site-navigation a:hover::after,
@@ -206,7 +204,7 @@ body {
   border: 1px solid var(--border);
   border-radius: 999px;
   background: var(--surface);
-} */
+} 
 
 body {
   background-color: var(--background);
@@ -228,11 +226,32 @@ body {
   color: var(--muted-text);
 }
 
+.hero-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 2rem;
+  align-items: center;
+}
+
 .hero-card {
+  justify-self: end;
+  width: 100%;
+  max-width: 26rem;
   padding: clamp(2rem, 5vw, 4rem);
   border: 1px solid var(--border);
   border-radius: 1.5rem;
   background: var(--card);
+}
+
+@media (max-width: 991.98px) {
+  .hero-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-card {
+    justify-self: stretch;
+    max-width: 100%;
+  }
 }
 
 .feature-card {
@@ -250,41 +269,46 @@ body {
    Eigene Highlight-Farbe: #AA49BE
 ========================================== */
 
-Button „Mehr erfahren“ 
+/*Button „Mehr erfahren“ */
 .hero-button-primary {
+  display: inline-block;
+  padding: 0.8rem 1.2rem;
   border: 2px solid var(--highlight);
-  background-color: var(--primary);
-  color: var(--primary);
+  border-radius: 999px;
+  background-color: var(--highlight);
+  color: #fff;
   font-weight: 700;
-} 
-
- Mouse Hover und Tastatur-Fokus 
-.hero-button-primary:hover,
-.hero-button-primary:focus {
-  border-color: var(--highlight-dark);
-  background-color: var(--highlight-dark);
-  color: var(--highlight);
+  text-decoration: none;
 }
 
-Button „Entdecken“ 
+.hero-button-primary:hover,
+.hero-button-primary:focus {
+  border-color: var(--primary);
+  background-color: var(--transparent);
+  color: #fff;
+}
+
+/*Button „Entdecken“*/
 .hero-button-secondary {
-  border: 2px solid var(--border);
+  display: inline-block;
+  padding: 0.8rem 1.2rem;
+  border: 2px solid var(--primary);
+  border-radius: 999px;
   background-color: transparent;
   color: var(--primary);
   font-weight: 700;
-} 
-
-Der zweite Button wird beim Hover gefüllt 
-.hero-button-secondary:hover,
-.hero-button-secondary:focus {
-  border-color: var(--highlight);
-  background-color: var(--highlight);
-  color: #ffffff; 
+  text-decoration: none;
 }
 
+.hero-button-secondary:hover,
+.hero-button-secondary:focus {
+  border-color: var(--primary);
+  background-color: var(--transparent);
+  color: #ffffff;
+}
 
-.feature-card:hover {
-  box-shadow: 0 1rem 2.5rem rgb(28 28 26 / 10%);
+/*.feature-card:hover {
+  box-shadow: var(--border);
   transform: translateY(-0.3rem);
 } 
 
@@ -299,7 +323,7 @@ Der zweite Button wird beim Hover gefüllt
   width: 2.25rem;
   height: 2.25rem;
   border-radius: 50%;
-  background: var(--primary);
+  background: var(--hightlight);
   color: #fff;
   font-size: 0.8rem;
   font-weight: 700;
@@ -322,8 +346,6 @@ Der zweite Button wird beim Hover gefüllt
 
   /* Weniger Leerraum über und unter dem Header-Inhalt */
   padding-block: 0.002rem;
-
-  /*border-bottom: var(--border);*/
   background: var(--box);
 
   /*backdrop-filter: var(--box);
@@ -343,18 +365,18 @@ Der zweite Button wird beim Hover gefüllt
 
 /* Logo */
 
-/*.site-brand {
+.site-brand {
   display: inline-flex;
   align-items: center;
   margin: 0;
   padding: 0;
-}*/
+}
 
 .site-logo {
   display: block;
   width: auto;
   height: 8.25rem;
-  max-width: min(30rem, 40vw);
+  max-width: min(20rem, 30vw);
   object-fit: contain;
   object-position: left center;
 }
