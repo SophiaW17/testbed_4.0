@@ -1,9 +1,6 @@
 ---
-title: "Welcome to the Testbed"
+title: "Dein Testbed"
 ---
+Diese Website ist momentan unter bearbeitung. 
 
-# Start page - Coming soon
-
-Diese Website wurde von Grund auf mit **Hugo** und einem eigenen Theme gebaut.
-
-Wir erstellen gerade das Layout, CSS und alle Templates selbst.
+Bitte keine weitere überschrift machen. Das sieht nicht so gut aus. 
