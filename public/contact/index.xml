@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Contact on Testbed</title>
+		<link>http://localhost:1313/contact/</link>
+		<description>Recent content in Contact on Testbed</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 09 Nov 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/contact/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>How to join</title>
+				<link>http://localhost:1313/contact/how-to-join/</link>
+				<pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/contact/how-to-join/</guid>
+				<description>&lt;p&gt;Coming soon&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

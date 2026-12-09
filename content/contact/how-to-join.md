@@ -1,8 +1,8 @@
 ---
-title: "Partner"
+title: "How to join"
 date: 2026-11-09
-draft: true
-description: "Partner and more"
+draft: false
+description: "start page "
 tags: ["content", "Markdown"]
 ---
 Coming soon

@@ -13,7 +13,7 @@ theme = 'mein-theme'
 
 [[menu.main]]
   name   = "Services"
-  url    = "/services"
+  url    = "/services/"
   weight = 20
 
 [[menu.main]]
@@ -45,7 +45,6 @@ theme = 'mein-theme'
   parent = "Partner"
   weight = 29
 
-
 [[menu.main]]
   name   = "Testbed"
   url    = "/testbed"
@@ -60,3 +59,9 @@ theme = 'mein-theme'
   name   = "Contact"
   url    = "/contact"
   weight = 60
+
+[[menu.main]]
+  name   = "How to join"
+  url    = "/contact/how-to-join"
+  parent = "Contact"
+  weight = 51

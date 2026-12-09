@@ -18,13 +18,48 @@
 				<link>http://localhost:1313/about/</link>
 				<pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
 				<guid>http://localhost:1313/about/</guid>
-				<description>&lt;p&gt;test 4.0&lt;/p&gt;&#xA;&lt;p&gt;Hallo welt&lt;/p&gt;</description>
+				<description>&lt;p&gt;This page is currently under construction.  Test&lt;/p&gt;</description>
 			</item>
 			<item>
-				<title>Contact</title>
-				<link>http://localhost:1313/contact/</link>
+				<title>Contribution and Affiliation</title>
+				<link>http://localhost:1313/partner/c-and-a/</link>
 				<pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/contact/</guid>
+				<guid>http://localhost:1313/partner/c-and-a/</guid>
+				<description>&lt;p&gt;Coming soon&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Dashboard</title>
+				<link>http://localhost:1313/dashboard/</link>
+				<pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/dashboard/</guid>
+				<description>&lt;p&gt;Coming soon Tes&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Doku1</title>
+				<link>http://localhost:1313/services/doku1/</link>
+				<pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/services/doku1/</guid>
+				<description>&lt;p&gt;Coming soon&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Doku2</title>
+				<link>http://localhost:1313/services/doku2/</link>
+				<pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/services/doku2/</guid>
+				<description>&lt;p&gt;Coming soon&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Doku3</title>
+				<link>http://localhost:1313/services/doku3/</link>
+				<pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/services/doku3/</guid>
+				<description>&lt;p&gt;Coming soon&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>How to join</title>
+				<link>http://localhost:1313/contact/how-to-join/</link>
+				<pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/contact/how-to-join/</guid>
 				<description>&lt;p&gt;Coming soon&lt;/p&gt;</description>
 			</item>
 			<item>
@@ -32,7 +67,7 @@
 				<link>http://localhost:1313/testbed/</link>
 				<pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
 				<guid>http://localhost:1313/testbed/</guid>
-				<description>&lt;p&gt;Coming soon&lt;/p&gt;</description>
+				<description>&lt;p&gt;A Testbed is a&amp;hellip;.&lt;/p&gt;&#xA;&lt;h3 id=&#34;why-do-we-need-it&#34;&gt;Why do we need it?&lt;/h3&gt;&#xA;&lt;h3 id=&#34;what-do-we-test&#34;&gt;What do we test?&lt;/h3&gt;</description>
 			</item>
 	</channel>
 </rss>
