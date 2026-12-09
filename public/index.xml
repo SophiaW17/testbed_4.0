@@ -70,6 +70,13 @@
 				<description></description>
 			</item>
 			<item>
+				<title></title>
+				<link>http://localhost:1313/privacy/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/privacy/</guid>
+				<description>&lt;h1 id=&#34;coming-soon&#34;&gt;Coming Soon&lt;/h1&gt;</description>
+			</item>
+			<item>
 				<title>Imprint</title>
 				<link>http://localhost:1313/impressum/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>

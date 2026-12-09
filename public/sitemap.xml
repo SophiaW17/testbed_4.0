@@ -50,6 +50,8 @@
     <loc>http://localhost:1313/testbed/</loc>
     <lastmod>2026-11-09T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/privacy/</loc>
+  </url><url>
     <loc>http://localhost:1313/categories/</loc>
   </url><url>
     <loc>http://localhost:1313/impressum/</loc>
