@@ -12,16 +12,32 @@ theme = 'mein-theme'
   weight = 10
 
 [[menu.main]]
-  name   = "Test"
-  url    = "/test"
-  weight = 10
+  name   = "Services"
+  url    = "/services"
+  weight = 20
 
+[[menu.main]]
+  name   = "Doku1"
+  url    = "/services/doku1"
+  parent = "Services"
+  weight = 5
+
+[[menu.main]]
+  name   = "Partner"
+  url    = "/partner"
+  weight = 30
+  
 [[menu.main]]
   name   = "Testbed"
   url    = "/testbed"
-  weight = 10
+  weight = 40
+
+[[menu.main]]
+  name   = "Dashboard"
+  url    = "/dashboard"
+  weight = 50
 
 [[menu.main]]
   name   = "Contact"
   url    = "/contact"
-  weight = 30
+  weight = 60
