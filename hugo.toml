@@ -20,7 +20,19 @@ theme = 'mein-theme'
   name   = "Doku1"
   url    = "/services/doku1"
   parent = "Services"
-  weight = 5
+  weight = 17
+
+[[menu.main]]
+  name   = "Doku2"
+  url    = "/services/doku2"
+  parent = "Services"
+  weight = 18
+
+[[menu.main]]
+  name   = "Doku3"
+  url    = "/services/doku3"
+  parent = "Services"
+  weight = 19
 
 [[menu.main]]
   name   = "Partner"
