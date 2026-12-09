@@ -630,7 +630,6 @@ body {
   border-radius: 0.5rem;
   color: var(--headnavigationtext);
 }
-}
 
 /* 5. Mobile Ansicht (innerhalb des Burger-Menüs sauber einrücken) */
 @media (max-width: 991.98px) {
