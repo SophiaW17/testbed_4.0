@@ -17,11 +17,6 @@ theme = 'mein-theme'
   weight = 20
 
 [[menu.main]]
-  name   = "Partner"
-  url    = "/partner"
-  weight = 30
-
-[[menu.main]]
   name   = "Doku1"
   url    = "/services/doku1"
   parent = "Services"
@@ -38,7 +33,12 @@ theme = 'mein-theme'
   url    = "/services/doku3"
   parent = "Services"
   weight = 19
-  
+
+[[menu.main]]
+  name   = "Partner"
+  url    = "/partner"
+  weight = 30
+
 [[menu.main]]
   name   = "Contribution and Affiliation"
   url    = "/partner/c-and-a"
@@ -49,6 +49,13 @@ theme = 'mein-theme'
   name   = "Testbed"
   url    = "/testbed"
   weight = 40
+
+
+[[menu.main]]
+  name   = "How to use"
+  url    = "/testbed/how-to-use"
+  parent = "Testbed"
+  weight = 39
 
 [[menu.main]]
   name   = "Dashboard"
@@ -64,4 +71,4 @@ theme = 'mein-theme'
   name   = "How to join"
   url    = "/contact/how-to-join"
   parent = "Contact"
-  weight = 51
+  weight = 59
