@@ -28,6 +28,20 @@
 				<description>&lt;p&gt;Coming soon&lt;/p&gt;</description>
 			</item>
 			<item>
+				<title>Partner</title>
+				<link>http://localhost:1313/partner/</link>
+				<pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/partner/</guid>
+				<description>&lt;p&gt;Coming soon&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Partner start page</title>
+				<link>http://localhost:1313/services/</link>
+				<pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/services/</guid>
+				<description>&lt;p&gt;Coming soon&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>Testbed</title>
 				<link>http://localhost:1313/testbed/</link>
 				<pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
