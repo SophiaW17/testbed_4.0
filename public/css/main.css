@@ -641,3 +641,183 @@ body {
     background-color: transparent;
   }
 }}
+
+/* ----------------------------------
+   CONTACT – Bootstrap-Ergänzungen
+----------------------------------- */
+
+.contact-page {
+  max-width: 70rem;
+}
+
+.contact-hero {
+  max-width: 48rem;
+}
+
+.contact-eyebrow {
+  color: var(--primary);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+}
+
+.contact-intro {
+  max-width: 42rem;
+  color: var(--muted-text);
+  font-size: 1.1rem;
+}
+
+.contact-intro p:last-child {
+  margin-bottom: 0;
+}
+
+/* Gemeinsame Karten */
+.contact-info-card,
+.contact-form-card {
+  overflow: hidden;
+  border: 1px solid var(--border) !important;
+  border-radius: 1.25rem;
+}
+
+/* Linke Karte */
+.contact-info-card {
+  background: var(--box);
+  box-shadow: 0 6px 18px rgba(255, 255, 255, 1);
+  color: var(--text);
+}
+
+/* Rechte Karte */
+.contact-form-card {
+  background: var(--card);
+  color: var(--text);
+}
+
+.contact-info-card h2,
+.contact-form-card h2 {
+  color: var(--text);
+}
+
+.contact-card-text {
+  color: var(--muted-text);
+}
+
+.contact-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.contact-detail-label {
+  color: var(--primary);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.contact-detail-link,
+.contact-detail-value {
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.contact-detail-link {
+  text-decoration: none;
+}
+
+.contact-detail-link:hover {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+/* Bootstrap-Formular an deine Farben anpassen */
+.contact-form-card .form-label {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.contact-form-card .form-control {
+  border: 1px solid var(--border);
+  border-radius: 0.7rem;
+  background: rgb(255 255 255 / 90%);
+  color: var(--headnavigationtext);
+  padding: 0.75rem 0.9rem;
+}
+
+.contact-form-card .form-control:focus {
+  border-color: var(--highlight);
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(255, 255, 255, 1);
+}
+
+.contact-form-card textarea.form-control {
+  min-height: 11rem;
+  resize: vertical;
+}
+
+.contact-form-card .form-check-input {
+  border-color: var(--border);
+  cursor: pointer;
+}
+
+.contact-form-card .form-check-input:checked {
+  border-color: var(--border);
+  background-color: var(--transparent);
+}
+
+.contact-form-card .form-check-input:focus {
+  box-shadow: 0 6px 18px rgba(255, 255, 255, 1);
+}
+
+.contact-form-card .form-check-label {
+  color: var(--muted-text);
+  line-height: 1.5;
+}
+
+.contact-form-card .form-check-label a {
+  color: var(--primary);
+}
+
+.contact-form-card .form-check-label a:hover {
+  color: var(--text);
+}
+
+/* Senden-Button */
+.contact-submit-btn {
+  border: 2px solid var(--text);
+  border-radius: 999px;
+  background: var(--glow);
+  box-shadow: 0 6px 18px rgba(255, 255, 255, 1);
+  color: var(--box);
+  font-weight: 800;
+  transition:
+    transform 180ms ease,
+    background-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.contact-submit-btn:hover,
+.contact-submit-btn:focus {
+  border-color: var(--text);
+  background: var(--primary);
+  box-shadow: 0 6px 18px rgba(255, 255, 255, 1);
+  color: var(--headnavigationtext);
+  transform: translateY(-2px);
+}
+
+.contact-submit-btn:focus-visible {
+  outline: 3px solid var(--text);
+  outline-offset: 3px;
+}
+
+/* Auf kleinen Geräten Button über volle Breite */
+@media (max-width: 575.98px) {
+  .contact-submit-btn {
+    width: 100%;
+  }
+
+  .contact-info-card,
+  .contact-form-card {
+    border-radius: 1rem;
+  }
+}
