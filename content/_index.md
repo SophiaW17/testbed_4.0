@@ -1,6 +1,5 @@
 ---
-title: "Dein Testbed"
+title: "Your Testbed"
 ---
-Diese Website ist momentan unter bearbeitung. 
-
-Bitte keine weitere überschrift machen. Das sieht nicht so gut aus. 
+This website is currently under construction. 
+Please to not make any more headlines, it looks awful. Thanks. 

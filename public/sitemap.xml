@@ -17,9 +17,6 @@
     <loc>http://localhost:1313/dashboard/</loc>
     <lastmod>2026-11-09T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/</loc>
-    <lastmod>2026-11-09T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/services/doku1/</loc>
     <lastmod>2026-11-09T00:00:00+00:00</lastmod>
   </url><url>
@@ -48,6 +45,9 @@
     <lastmod>2026-11-09T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/testbed/</loc>
+    <lastmod>2026-11-09T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/</loc>
     <lastmod>2026-11-09T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/privacy/</loc>
