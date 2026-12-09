@@ -69,5 +69,12 @@
 				<guid>http://localhost:1313/testbed/how-to-use/</guid>
 				<description></description>
 			</item>
+			<item>
+				<title>Imprint</title>
+				<link>http://localhost:1313/impressum/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/impressum/</guid>
+				<description>&lt;p&gt;The following provides mandatory data concerning the provider of this Website, obligations with regard to data protection, as well as other important legal references involving the Website of the FDO Forum (&lt;a href=&#34;https://fairdo.org&#34;&gt;https://fairdo.org&lt;/a&gt; and &lt;a href=&#34;http://fairdo.uni-goettingen.de&#34;&gt;http://fairdo.uni-goettingen.de&lt;/a&gt;) as required by German law.&lt;/p&gt;&#xA;&lt;h4 id=&#34;provider&#34;&gt;Provider&lt;/h4&gt;&#xA;&lt;p&gt;The provider of this Website within the legal meaning of the term is the Gesellschaft für wissenschaftliche Datenverarbeitung mbH Göttingen, abbreviated GWDG.&lt;/p&gt;&#xA;&lt;h4 id=&#34;contact-address&#34;&gt;Contact Address&lt;/h4&gt;&#xA;&lt;p&gt;Address&#x9;Gesellschaft für wissenschaftliche Datenverarbeitung mbH, Burckhardtweg 4, 37077 Göttingen&#xA;Telephone&#x9;+49 551 39‑30001&#xA;Hotline / Support&#x9;+49 551 39‑00000&#xA;E‑Mail (support)&#x9;support@gwdg.de&#xA;Website&#x9;www.gwdg.de&#xA;E‑Mail (general)&#x9;gwdg@gwdg.de&lt;/p&gt;</description>
+			</item>
 	</channel>
 </rss>
