@@ -613,12 +613,12 @@ body {
 .site-header .dropdown-menu {
   display: none;
   position: absolute;
-  top: 80%;
+  top: 100%;
   left: 3;
-  z-index: 300;
-  min-width: 3rem;
+  z-index: 800;
+  min-width: 5rem;
   margin-top: 0;
-  padding: 0.2rem 1;
+  padding: 1rem 1.25;
   
   /* Design-Anpassung (Farben an deinen Header anpassen) */
   background-color: var(--glow); /* Hintergrundfarbe des Kastens */

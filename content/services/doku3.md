@@ -1,8 +1,8 @@
 ---
 title: "Doku 3"
 date: 2026-11-09
-draft: false
-description: "start page "
+draft: true
+description: "dokumentation"
 tags: ["content", "Markdown"]
 ---
 Coming soon
