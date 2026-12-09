@@ -31,11 +31,9 @@
       {{ if .HasChildren }}
       <li class="nav-item dropdown">
         <a
-           class="nav-link dropdown-toggle {{ if or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }}active{{ end }}"
+          class="nav-link dropdown-toggle {{ if or ($.IsMenuCurrent "main" .) ($.HasMenuCurrent "main" .) }}active{{ end }}"
           href="{{ .URL }}"
           id="navbarDropdown-{{ .Identifier }}"
-                  role="button"
-                  data-bs-toggle="dropdown"
                   aria-expanded="false"
                 >
                   {{ .Name }}

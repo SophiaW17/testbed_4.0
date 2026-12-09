@@ -350,6 +350,16 @@ body {
   padding-block: 0.002rem;
   background: var(--box);
 
+  /* 1. Header und Links in den Vordergrund holen */
+.site-header {
+  position: relative;
+  z-index: 1050;
+}
+
+.site-header .nav-link {
+  position: relative;
+  z-index: 2;
+}
   /*backdrop-filter: var(--box);
   -webkit-backdrop-filter: var(--box);*/
 }
@@ -608,7 +618,6 @@ body {
 
 
 /* Header ausklapp Menü */
-
  /* 1. Standardmäßig komplett ausblenden (verhindert dauerhafte Sichtbarkeit) */
 .site-header .dropdown-menu {
   display: none;
