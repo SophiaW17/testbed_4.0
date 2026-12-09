@@ -1,6 +1,6 @@
 :root {
   --background: #036679;
-  --surface: #feca7a;
+  --surface: #feca7a; /*never used*/
   --text: #ffff;
   --muted-text: #ffffffe0;
   --primary: #FFFE5E;
@@ -78,10 +78,10 @@ body {
   text-decoration: none;
 }
 
-.site-navigation a::after {
+/*.site-navigation a::after {
   position: absolute;
   right: 0;
-  bottom: -0.5rem;
+  bottom: 0.5rem;
   left: 0;
   height: 2px;
   background: var(--headnavigationtext);
@@ -100,7 +100,7 @@ body {
 .site-navigation a[aria-current="page"]::after {
   transform: scaleX(1);
   transform-origin: left;
-} 
+} */
 @media (max-width: 40rem) {
   .header-inner {
     align-items: flex-start;
@@ -376,7 +376,7 @@ body {
 .site-logo {
   display: block;
   width: auto;
-  height: 8.25rem;
+  height: 6.5 rem;
   max-width: min(20rem, 30vw);
   object-fit: contain;
   object-position: left center;
@@ -419,29 +419,6 @@ body {
   background: var(--primary);
   color: var(--highlight);
   box-shadow: var(--highlight);
-}
-
-/* Hamburger-Menü 
-
-.site-menu-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 3rem;
-  height: 3rem;
-  padding: 0;
-  border: 1px solid var(--border);
-  border-radius: 50%;
-  background: var(--background);
-}
-
-.site-menu-button:hover {
-  border-color: var(--primary);
-  background: var(--textfarbe);
-}
-
-.site-menu-button:focus {
-  box-shadow: 0 0 0 0.25rem rgb(180 95 60 / 18%);
 }
 
 /* Mobile Navigation */
@@ -620,7 +597,7 @@ body {
   margin-top: 0;
   padding: 1rem 1.25;
   
-  /* Design-Anpassung (Farben an deinen Header anpassen) */
+  /* Farben und co an den Header anpassen) */
   background-color: var(--glow); /* Hintergrundfarbe des Kastens */
   border: 2px solid var(--muted-text);
   border-radius: 999px;
@@ -634,7 +611,7 @@ body {
   display: block;
 }
 
-/* 3. Styling der Unterpunkte passend zu deinen .nav-link Styles */
+/* 3. Styling der Unterpunkte passend zu de .nav-link Styles */
 .site-header .dropdown-item {
   display: block;
   width: 100%;
@@ -649,7 +626,7 @@ body {
 .site-header .dropdown-item:hover,
 .site-header .dropdown-item:focus,
 .site-header .dropdown-item.active {
-  background-color: rgba(0, 0, 0, 0.05); /* Leichte Schattierung beim Drüberfahren */
+  /*background-color: rgba(0, 0, 0, 0.05); /* Leichte Schattierung beim Drüberfahren */
   color: inherit;
 }
 
