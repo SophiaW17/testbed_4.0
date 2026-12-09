@@ -17,6 +17,11 @@ theme = 'mein-theme'
   weight = 20
 
 [[menu.main]]
+  name   = "Partner"
+  url    = "/partner"
+  weight = 30
+
+[[menu.main]]
   name   = "Doku1"
   url    = "/services/doku1"
   parent = "Services"
@@ -33,11 +38,6 @@ theme = 'mein-theme'
   url    = "/services/doku3"
   parent = "Services"
   weight = 19
-
-[[menu.main]]
-  name   = "Partner"
-  url    = "/partner"
-  weight = 30
   
 [[menu.main]]
   name   = "Contribution and Affiliation"
